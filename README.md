@@ -1,8 +1,8 @@
-# GX52 flatpak configuration
-This repository has the only purpose of holding the flatpak configuration of GX52.
+# GX52 Flatpak packaging
 
-If you want to open an issue or submit a patch for GX52, please use the official issue tracker:
-https://gitlab.com/leinardi/gx52/issues
+This repository only holds the Flathub packaging of [GX52](https://github.com/leinardi/gx52).
 
-Instead, if you want to report an issue related to the GX52's flatpak manifest or anything else
-included in this repository, feel free to use the issue tracker or open a  pull request here. 
+Please report all issues, with the app or with its Flatpak, in the main GX52 repository:
+https://github.com/leinardi/gx52/issues
+
+The files here are generated from the GX52 releases, so please send patches there too.
