@@ -27,8 +27,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/leinardi/gx52.git",
-                    "tag": "v1.2.0",
-                    "commit": "47a6268e8430bd0602e949207cabcc85fd96297d",
+                    "tag": "v1.3.1",
+                    "commit": "19c1547fb1875ff29e250953c9cb61283b63fdd7",
                     "disable-submodules": true
                 },
                 "cargo-sources.json",
